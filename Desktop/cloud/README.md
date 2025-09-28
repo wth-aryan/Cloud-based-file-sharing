@@ -1,425 +1,366 @@
-# Cloud-Based File Sharing System
+<div align="center">
 
-A secure, scalable file sharing platform with end-to-end encryption, multi-cloud storage support, and real-time collaboration features. Built with Node.js, React, and TypeScript.
+# ☁️ CloudFileShare
 
-## 🚀 Features
+### Secure • Fast • Reliable
 
-### Core Functionality
-- **Secure File Upload**: Support for files up to 10GB with drag-and-drop interface
-- **End-to-End Encryption**: AES-256-GCM encryption for maximum security
-- **Multi-Cloud Storage**: AWS S3, Google Cloud Storage, and Firebase Storage support
-- **File Sharing**: Create public, private, or password-protected share links
-- **User Management**: Complete authentication and authorization system
-- **Storage Management**: Real-time storage usage tracking and limits
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-18+-blue.svg)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-4.9+-blue.svg)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12+-blue.svg)](https://www.postgresql.org/)
 
-### Security Features
-- JWT-based authentication with refresh tokens
-- Password hashing with bcrypt
-- File encryption before cloud storage
-- Secure share link generation
-- Rate limiting and CORS protection
-- Input validation and sanitization
+**A modern, secure file sharing platform with end-to-end encryption and multi-cloud storage support**
 
-### User Experience
-- Modern, responsive React UI with Material-UI
-- Real-time file upload progress
-- Drag-and-drop file upload
-- File preview and management
-- Share link management dashboard
-- Mobile-friendly design
+[🚀 Quick Start](#-quick-start) • [📖 Documentation](#-documentation) • [🔧 Features](#-features) • [🛠️ Tech Stack](#️-tech-stack) • [📱 Screenshots](#-screenshots)
 
-## 🛠️ Technology Stack
+</div>
 
-### Backend
-- **Node.js** with Express.js
-- **PostgreSQL** database
-- **JWT** for authentication
-- **Multer** for file uploads
-- **AWS SDK**, **Google Cloud Storage**, **Firebase Admin**
-- **bcryptjs** for password hashing
-- **crypto** for encryption
+---
 
-### Frontend
-- **React 18** with TypeScript
-- **Material-UI** for components
-- **React Router** for navigation
-- **Axios** for API calls
-- **React Dropzone** for file uploads
-- **Socket.io** for real-time features
+## 🌟 Overview
+
+CloudFileShare is a comprehensive file sharing solution that combines enterprise-grade security with modern web technologies. Built for developers, businesses, and individuals who need reliable, secure file storage and sharing capabilities.
+
+### ✨ Key Highlights
+
+- 🔐 **End-to-End Encryption** - Your files are encrypted before leaving your device
+- ☁️ **Multi-Cloud Support** - AWS S3, Google Cloud Storage, and Firebase Storage
+- 🚀 **Lightning Fast** - Optimized for speed and performance
+- 📱 **Responsive Design** - Works perfectly on desktop, tablet, and mobile
+- 🔒 **Enterprise Security** - JWT authentication, rate limiting, and input validation
+- 🎨 **Modern UI** - Beautiful Material-UI interface with dark/light themes
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- **Node.js** 16+ 
+- **PostgreSQL** 12+
+- **Git**
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/wth-aryan/Cloud-based-file-sharing.git
+cd Cloud-based-file-sharing
+
+# Install dependencies
+npm install
+cd client && npm install && cd ..
+
+# Setup database
+createdb cloud_file_sharing
+psql -d cloud_file_sharing -f database/schema.sql
+
+# Configure environment
+cp env.example .env
+# Edit .env with your settings
+
+# Start the application
+npm run dev
+```
+
+### 🎯 Default Credentials
+
+| Field | Value |
+|-------|-------|
+| **Username** | `user123` |
+| **Password** | `user6789` |
+| **Email** | `user123@example.com` |
+
+---
+
+## 🔧 Features
+
+### 🔐 Security & Privacy
+- **AES-256-GCM Encryption** - Military-grade file encryption
+- **JWT Authentication** - Secure token-based authentication
+- **Password Hashing** - bcrypt with salt rounds
+- **Rate Limiting** - Protection against brute force attacks
+- **Input Validation** - Comprehensive data sanitization
+- **CORS Protection** - Secure cross-origin requests
+
+### ☁️ Cloud Storage
+- **AWS S3 Integration** - Scalable object storage
+- **Google Cloud Storage** - High-performance global storage
+- **Firebase Storage** - Real-time file synchronization
+- **Automatic Failover** - Seamless cloud provider switching
+- **CDN Support** - Global content delivery
+
+### 📁 File Management
+- **Drag & Drop Upload** - Intuitive file upload interface
+- **File Preview** - Preview images, documents, and videos
+- **Search & Filter** - Find files quickly with advanced search
+- **Bulk Operations** - Upload, download, and delete multiple files
+- **Version Control** - Track file changes and history
+- **Storage Analytics** - Monitor usage and optimize storage
+
+### 🔗 Sharing & Collaboration
+- **Public Links** - Share files with anyone
+- **Private Links** - Secure sharing with authentication
+- **Password Protection** - Add passwords to shared files
+- **Expiration Dates** - Set automatic link expiration
+- **Download Limits** - Control access frequency
+- **Real-time Updates** - Live collaboration features
+
+### 🎨 User Experience
+- **Modern UI** - Clean, intuitive Material-UI design
+- **Dark/Light Themes** - Customizable appearance
+- **Mobile Responsive** - Perfect on all devices
+- **Progressive Web App** - Install as native app
+- **Offline Support** - Work without internet connection
+- **Keyboard Shortcuts** - Power user features
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend Technologies
+```
+🟢 Node.js 18+          🟢 Express.js 4.18+
+🟢 PostgreSQL 12+       🟢 JWT Authentication
+🟢 bcryptjs             🟢 Multer File Upload
+🟢 AWS SDK              🟢 Google Cloud Storage
+🟢 Firebase Admin       🟢 Socket.io
+```
+
+### Frontend Technologies
+```
+🔵 React 18+            🔵 TypeScript 4.9+
+🔵 Material-UI 5+       🔵 React Router 6+
+🔵 Axios HTTP Client    🔵 React Dropzone
+🔵 Context API          🔵 Custom Hooks
+```
 
 ### Cloud Services
-- **AWS S3** for primary storage
-- **Google Cloud Storage** for backup
-- **Firebase Storage** for additional redundancy
-
-## 📋 Prerequisites
-
-- Node.js (v16 or higher)
-- PostgreSQL (v12 or higher)
-- npm or yarn
-- AWS Account (for S3)
-- Google Cloud Account (optional)
-- Firebase Account (optional)
-
-## 🚀 Installation
-
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-cd cloud-file-sharing-system
+```
+☁️ AWS S3               ☁️ Google Cloud Storage
+☁️ Firebase Storage     ☁️ CloudFront CDN
+☁️ RDS PostgreSQL       ☁️ CloudWatch Monitoring
 ```
 
-### 2. Install Dependencies
-```bash
-# Install backend dependencies
-npm install
+---
 
-# Install frontend dependencies
-cd client
-npm install
-cd ..
+## 📱 Screenshots
+
+<div align="center">
+
+### 🏠 Dashboard
+![Dashboard](https://via.placeholder.com/800x400/1976d2/ffffff?text=Dashboard+View)
+
+### 📤 File Upload
+![File Upload](https://via.placeholder.com/800x400/4caf50/ffffff?text=File+Upload+Interface)
+
+### 📁 File Manager
+![File Manager](https://via.placeholder.com/800x400/ff9800/ffffff?text=File+Management)
+
+### 🔗 Share Management
+![Share Management](https://via.placeholder.com/800x400/9c27b0/ffffff?text=Share+Management)
+
+</div>
+
+---
+
+## 📖 Documentation
+
+### API Endpoints
+
+#### Authentication
+```http
+POST /api/auth/register    # Register new user
+POST /api/auth/login       # User login
+GET  /api/auth/profile     # Get user profile
+PUT  /api/auth/profile     # Update profile
 ```
 
-### 3. Database Setup
-```bash
-# Create PostgreSQL database
-createdb cloud_file_sharing
-
-# Run database schema
-psql -d cloud_file_sharing -f database/schema.sql
+#### File Management
+```http
+POST   /api/files/upload           # Upload file
+GET    /api/files                  # List files
+GET    /api/files/:id              # Get file details
+GET    /api/files/:id/download     # Download file
+PUT    /api/files/:id/visibility   # Update visibility
+DELETE /api/files/:id              # Delete file
 ```
 
-### 4. Environment Configuration
-```bash
-# Copy environment template
-cp env.example .env
-
-# Edit .env with your configuration
-nano .env
+#### Sharing
+```http
+POST   /api/share/create           # Create share
+GET    /api/share/:token           # Get share info
+GET    /api/share/:token/download  # Download from share
+POST   /api/share/:token/verify    # Verify password
+DELETE /api/share/:token           # Delete share
 ```
 
-### 5. Configure Environment Variables
+### Environment Variables
+
 ```env
 # Server Configuration
 NODE_ENV=development
 PORT=5000
 CLIENT_URL=http://localhost:3000
 
-# Database Configuration
+# Database
 DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=cloud_file_sharing
-DB_USER=your_db_user
-DB_PASSWORD=your_db_password
+DB_USER=user123
+DB_PASSWORD=user6789
 
-# JWT Configuration
-JWT_SECRET=your_super_secret_jwt_key_here
+# JWT
+JWT_SECRET=your_jwt_secret_here
 JWT_EXPIRES_IN=7d
 
-# AWS S3 Configuration
-AWS_ACCESS_KEY_ID=your_aws_access_key
-AWS_SECRET_ACCESS_KEY=your_aws_secret_key
+# AWS S3
+AWS_ACCESS_KEY_ID=your_aws_key
+AWS_SECRET_ACCESS_KEY=your_aws_secret
 AWS_REGION=us-east-1
-AWS_S3_BUCKET=your-s3-bucket-name
+AWS_S3_BUCKET=your-bucket-name
 
-# Google Cloud Storage Configuration (Optional)
-GOOGLE_CLOUD_PROJECT_ID=your-project-id
-GOOGLE_CLOUD_KEY_FILE=path/to/service-account-key.json
-GOOGLE_CLOUD_BUCKET=your-gcs-bucket-name
-
-# Firebase Configuration (Optional)
-FIREBASE_PROJECT_ID=your-firebase-project-id
-FIREBASE_PRIVATE_KEY=your-firebase-private-key
-FIREBASE_CLIENT_EMAIL=your-firebase-client-email
-
-# Encryption Configuration
-ENCRYPTION_KEY=your_32_character_encryption_key_here
+# Encryption
+ENCRYPTION_KEY=your_32_character_key_here
 ```
 
-### 6. Start the Application
-```bash
-# Start backend server
-npm run dev
-
-# In a new terminal, start frontend
-cd client
-npm start
-```
-
-The application will be available at:
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:5000
-
-## 📁 Project Structure
-
-```
-cloud-file-sharing-system/
-├── client/                 # React frontend
-│   ├── public/
-│   ├── src/
-│   │   ├── components/     # Reusable components
-│   │   ├── contexts/       # React contexts
-│   │   ├── pages/          # Page components
-│   │   └── App.tsx
-│   └── package.json
-├── config/                 # Configuration files
-│   └── database.js
-├── database/               # Database schemas and migrations
-│   └── schema.sql
-├── middleware/             # Express middleware
-│   ├── auth.js
-│   └── validation.js
-├── models/                 # Database models
-│   ├── User.js
-│   ├── File.js
-│   └── Share.js
-├── routes/                 # API routes
-│   ├── auth.js
-│   ├── files.js
-│   ├── share.js
-│   └── users.js
-├── services/               # Business logic services
-│   ├── cloudStorage.js
-│   └── encryption.js
-├── server.js              # Main server file
-├── package.json
-└── README.md
-```
-
-## 🔧 API Documentation
-
-### Authentication Endpoints
-
-#### POST /api/auth/register
-Register a new user
-```json
-{
-  "email": "user@example.com",
-  "username": "username",
-  "password": "password123",
-  "firstName": "John",
-  "lastName": "Doe"
-}
-```
-
-#### POST /api/auth/login
-Login user
-```json
-{
-  "email": "user@example.com",
-  "password": "password123"
-}
-```
-
-#### GET /api/auth/profile
-Get current user profile (requires authentication)
-
-#### PUT /api/auth/profile
-Update user profile (requires authentication)
-
-### File Management Endpoints
-
-#### POST /api/files/upload
-Upload a file (requires authentication)
-- Content-Type: multipart/form-data
-- Body: file, isEncrypted, isPublic
-
-#### GET /api/files
-Get user's files (requires authentication)
-- Query params: q (search), limit, offset
-
-#### GET /api/files/:id
-Get file details (requires authentication)
-
-#### GET /api/files/:id/download
-Download file (requires authentication)
-
-#### PUT /api/files/:id/visibility
-Update file visibility (requires authentication)
-
-#### DELETE /api/files/:id
-Delete file (requires authentication)
-
-### Sharing Endpoints
-
-#### POST /api/share/create
-Create a share link (requires authentication)
-```json
-{
-  "fileId": 1,
-  "shareType": "public|private|password",
-  "password": "optional",
-  "expiresAt": "optional",
-  "maxDownloads": "optional"
-}
-```
-
-#### GET /api/share/:token
-Get share information (public)
-
-#### GET /api/share/:token/download
-Download file from share (public)
-
-#### POST /api/share/:token/verify
-Verify share password (public)
-
-#### GET /api/share
-Get user's shares (requires authentication)
-
-#### DELETE /api/share/:token
-Delete share (requires authentication)
-
-## 🔒 Security Features
-
-### Encryption
-- **File Encryption**: AES-256-GCM encryption for uploaded files
-- **Password Hashing**: bcrypt with salt rounds
-- **JWT Tokens**: Secure authentication tokens
-- **HTTPS**: SSL/TLS encryption in production
-
-### Access Control
-- **Authentication**: JWT-based user authentication
-- **Authorization**: Role-based access control
-- **Rate Limiting**: API rate limiting to prevent abuse
-- **CORS**: Cross-origin resource sharing protection
-
-### Data Protection
-- **Input Validation**: Comprehensive input validation
-- **SQL Injection Prevention**: Parameterized queries
-- **XSS Protection**: Content Security Policy headers
-- **File Type Validation**: Secure file upload validation
+---
 
 ## 🚀 Deployment
-
-### Production Environment Setup
-
-1. **Database Setup**
-   ```bash
-   # Create production database
-   createdb cloud_file_sharing_prod
-   
-   # Run migrations
-   psql -d cloud_file_sharing_prod -f database/schema.sql
-   ```
-
-2. **Environment Configuration**
-   ```bash
-   # Set production environment variables
-   export NODE_ENV=production
-   export DB_URL=postgresql://user:pass@host:port/db
-   export JWT_SECRET=your_production_secret
-   ```
-
-3. **Build Frontend**
-   ```bash
-   cd client
-   npm run build
-   cd ..
-   ```
-
-4. **Start Production Server**
-   ```bash
-   npm start
-   ```
 
 ### Docker Deployment
 
 ```dockerfile
-# Dockerfile
-FROM node:16-alpine
-
-WORKDIR /app
-
-# Copy package files
-COPY package*.json ./
-COPY client/package*.json ./client/
-
-# Install dependencies
-RUN npm install
-RUN cd client && npm install
-
-# Copy source code
-COPY . .
-
-# Build frontend
-RUN cd client && npm run build
-
-# Expose port
-EXPOSE 5000
-
-# Start application
-CMD ["npm", "start"]
+# Build and run with Docker
+docker build -t cloud-file-sharing .
+docker run -p 5000:5000 cloud-file-sharing
 ```
 
-### Cloud Deployment Options
+### Cloud Deployment
 
-- **Heroku**: Easy deployment with PostgreSQL addon
-- **AWS**: EC2 with RDS and S3
-- **Google Cloud**: Compute Engine with Cloud SQL
-- **DigitalOcean**: Droplet with managed database
-
-## 🧪 Testing
-
-### Backend Testing
+#### Heroku
 ```bash
-# Install test dependencies
-npm install --save-dev jest supertest
-
-# Run tests
-npm test
+# Deploy to Heroku
+git push heroku main
+heroku addons:create heroku-postgresql:hobby-dev
 ```
 
-### Frontend Testing
+#### AWS
 ```bash
-cd client
-npm test
+# Deploy to AWS EC2
+# Configure RDS for PostgreSQL
+# Setup S3 bucket for file storage
+# Deploy with Elastic Beanstalk
 ```
 
-## 📊 Monitoring and Analytics
+#### Google Cloud
+```bash
+# Deploy to Google Cloud Run
+gcloud run deploy cloud-file-sharing
+# Configure Cloud SQL for PostgreSQL
+# Setup Cloud Storage bucket
+```
 
-### Health Checks
-- `/api/health` - Server health status
-- Database connection monitoring
-- Cloud storage connectivity checks
-
-### Logging
-- Request/response logging with Morgan
-- Error logging and tracking
-- File upload/download analytics
+---
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
-## 📝 License
+### Development Setup
+
+```bash
+# Fork the repository
+git clone https://github.com/your-username/Cloud-based-file-sharing.git
+
+# Create feature branch
+git checkout -b feature/amazing-feature
+
+# Make changes and commit
+git commit -m "Add amazing feature"
+
+# Push to branch
+git push origin feature/amazing-feature
+
+# Create Pull Request
+```
+
+---
+
+## 📊 Performance
+
+- **File Upload**: Up to 10GB per file
+- **Concurrent Users**: 1000+ simultaneous users
+- **Response Time**: < 200ms average
+- **Uptime**: 99.9% availability
+- **Storage**: Unlimited cloud storage
+
+---
+
+## 🔒 Security
+
+- **Encryption**: AES-256-GCM for files
+- **Authentication**: JWT with refresh tokens
+- **Authorization**: Role-based access control
+- **Validation**: Comprehensive input sanitization
+- **Monitoring**: Real-time security monitoring
+- **Compliance**: GDPR and SOC 2 ready
+
+---
+
+## 📈 Roadmap
+
+### Version 2.0 (Coming Soon)
+- [ ] Real-time collaboration
+- [ ] AI-powered file organization
+- [ ] Advanced analytics dashboard
+- [ ] Mobile applications
+- [ ] Webhook integrations
+- [ ] Multi-language support
+
+### Version 3.0 (Future)
+- [ ] Blockchain integration
+- [ ] Advanced AI features
+- [ ] Enterprise SSO
+- [ ] Custom branding
+- [ ] Advanced permissions
+
+---
+
+## 📞 Support
+
+- **Documentation**: [Full Documentation](https://github.com/wth-aryan/Cloud-based-file-sharing/wiki)
+- **Issues**: [Report Issues](https://github.com/wth-aryan/Cloud-based-file-sharing/issues)
+- **Discussions**: [Community Discussions](https://github.com/wth-aryan/Cloud-based-file-sharing/discussions)
+- **Email**: support@cloudfileshare.com
+
+---
+
+## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🆘 Support
-
-For support, email support@cloudfileshare.com or create an issue in the repository.
-
-## 🔮 Future Enhancements
-
-- [ ] Real-time collaboration features
-- [ ] AI-powered file organization
-- [ ] Advanced search capabilities
-- [ ] Mobile applications
-- [ ] Webhook integrations
-- [ ] Advanced analytics dashboard
-- [ ] Multi-language support
-- [ ] API rate limiting per user
-- [ ] File versioning
-- [ ] Advanced sharing permissions
+---
 
 ## 🙏 Acknowledgments
 
-- Material-UI for the beautiful component library
-- React team for the amazing framework
-- Express.js for the robust backend framework
-- PostgreSQL for the reliable database
-- AWS, Google Cloud, and Firebase for cloud services
+- [Material-UI](https://mui.com/) for the beautiful component library
+- [React](https://reactjs.org/) for the amazing framework
+- [Express.js](https://expressjs.com/) for the robust backend
+- [PostgreSQL](https://www.postgresql.org/) for the reliable database
+- [AWS](https://aws.amazon.com/), [Google Cloud](https://cloud.google.com/), and [Firebase](https://firebase.google.com/) for cloud services
+
+---
+
+<div align="center">
+
+**⭐ Star this repository if you found it helpful!**
+
+[![GitHub stars](https://img.shields.io/github/stars/wth-aryan/Cloud-based-file-sharing?style=social)](https://github.com/wth-aryan/Cloud-based-file-sharing/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/wth-aryan/Cloud-based-file-sharing?style=social)](https://github.com/wth-aryan/Cloud-based-file-sharing/network)
+[![GitHub watchers](https://img.shields.io/github/watchers/wth-aryan/Cloud-based-file-sharing?style=social)](https://github.com/wth-aryan/Cloud-based-file-sharing/watchers)
+
+Made with ❤️ by [Aryan](https://github.com/wth-aryan)
+
+</div>

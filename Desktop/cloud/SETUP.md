@@ -41,11 +41,16 @@ CLIENT_URL=http://localhost:3000
 DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=cloud_file_sharing
-DB_USER=your_username
-DB_PASSWORD=your_password
+DB_USER=user123
+DB_PASSWORD=user6789
 JWT_SECRET=your_jwt_secret_here
 ENCRYPTION_KEY=your_32_character_key_here
 ```
+
+**Default Login Credentials:**
+- Username: `user123`
+- Password: `user6789`
+- Email: `user123@example.com`
 
 ### 4. Start Application
 
